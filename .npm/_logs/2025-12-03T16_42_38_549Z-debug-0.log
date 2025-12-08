@@ -1,0 +1,954 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@9.2.0
+2 info using node@v18.19.1
+3 timing npm:load:whichnode Completed in 0ms
+4 timing config:load:defaults Completed in 4ms
+5 timing config:load:file:/usr/share/nodejs/npm/npmrc Completed in 5ms
+6 timing config:load:builtin Completed in 5ms
+7 timing config:load:cli Completed in 3ms
+8 timing config:load:env Completed in 0ms
+9 timing config:load:project Completed in 1ms
+10 timing config:load:file:/home/ubuntu/.npmrc Completed in 0ms
+11 timing config:load:user Completed in 0ms
+12 timing config:load:file:/etc/npmrc Completed in 1ms
+13 timing config:load:global Completed in 1ms
+14 timing config:load:setEnvs Completed in 1ms
+15 timing config:load Completed in 16ms
+16 timing npm:load:configload Completed in 16ms
+17 timing npm:load:mkdirpcache Completed in 1ms
+18 timing npm:load:mkdirplogs Completed in 0ms
+19 verbose title npm install
+20 verbose argv "install"
+21 timing npm:load:setTitle Completed in 1ms
+22 timing config:load:flatten Completed in 4ms
+23 timing npm:load:display Completed in 6ms
+24 verbose logfile logs-max:10 dir:/home/ubuntu/.npm/_logs/2025-12-03T16_42_38_549Z-
+25 verbose logfile /home/ubuntu/.npm/_logs/2025-12-03T16_42_38_549Z-debug-0.log
+26 timing npm:load:logFile Completed in 9ms
+27 timing npm:load:timers Completed in 0ms
+28 timing npm:load:configScope Completed in 0ms
+29 timing npm:load Completed in 36ms
+30 silly logfile done cleaning log files
+31 timing config:load:flatten Completed in 0ms
+32 timing arborist:ctor Completed in 1ms
+33 timing idealTree:init Completed in 180ms
+34 timing idealTree:userRequests Completed in 1ms
+35 silly idealTree buildDeps
+36 timing idealTree:#root Completed in 1ms
+37 timing idealTree:buildDeps Completed in 1ms
+38 timing idealTree:fixDepFlags Completed in 1ms
+39 timing idealTree Completed in 186ms
+40 timing arborist:ctor Completed in 0ms
+41 timing reify:loadTrees Completed in 301ms
+42 timing reify:diffTrees Completed in 6ms
+43 silly reify moves {}
+44 timing reify:retireShallow Completed in 1ms
+45 timing reify:createSparse Completed in 2ms
+46 timing reify:loadBundles Completed in 0ms
+47 silly audit bulk request {
+47 silly audit   '@noble/hashes': [ '1.8.0' ],
+47 silly audit   '@paralleldrive/cuid2': [ '2.3.1' ],
+47 silly audit   accepts: [ '1.0.7' ],
+47 silly audit   'ansi-colors': [ '4.1.1' ],
+47 silly audit   'ansi-regex': [ '5.0.1' ],
+47 silly audit   'ansi-styles': [ '4.3.0' ],
+47 silly audit   'any-promise': [ '1.3.0' ],
+47 silly audit   anymatch: [ '3.1.3' ],
+47 silly audit   argparse: [ '2.0.1' ],
+47 silly audit   asap: [ '2.0.6' ],
+47 silly audit   asynckit: [ '0.4.0' ],
+47 silly audit   'balanced-match': [ '1.0.2' ],
+47 silly audit   'base64-url': [ '1.3.3', '1.2.1' ],
+47 silly audit   'basic-auth-connect': [ '1.0.0' ],
+47 silly audit   batch: [ '0.5.1' ],
+47 silly audit   'binary-extensions': [ '2.3.0' ],
+47 silly audit   'body-parser': [ '1.4.3' ],
+47 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+47 silly audit   braces: [ '3.0.3' ],
+47 silly audit   'browser-stdout': [ '1.3.1' ],
+47 silly audit   'buffer-crc32': [ '0.2.3' ],
+47 silly audit   bytes: [ '1.0.0' ],
+47 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+47 silly audit   'call-bound': [ '1.0.4' ],
+47 silly audit   camelcase: [ '6.3.0' ],
+47 silly audit   chalk: [ '4.1.2' ],
+47 silly audit   'supports-color': [ '7.2.0', '8.1.1' ],
+47 silly audit   chokidar: [ '3.5.3' ],
+47 silly audit   cliui: [ '7.0.4' ],
+47 silly audit   'color-convert': [ '2.0.1' ],
+47 silly audit   'color-name': [ '1.1.4' ],
+47 silly audit   'combined-stream': [ '1.0.8' ],
+47 silly audit   commander: [ '1.3.2' ],
+47 silly audit   'component-emitter': [ '1.3.1' ],
+47 silly audit   compressible: [ '1.1.1' ],
+47 silly audit   compression: [ '1.0.11' ],
+47 silly audit   debug: [ '1.0.4', '1.0.2', '4.3.4', '4.4.3' ],
+47 silly audit   'on-headers': [ '1.0.2', '0.0.0' ],
+47 silly audit   vary: [ '1.0.1', '0.1.0' ],
+47 silly audit   'concat-map': [ '0.0.1' ],
+47 silly audit   connect: [ '2.21.0' ],
+47 silly audit   'connect-timeout': [ '1.1.1' ],
+47 silly audit   cookie: [ '0.1.2' ],
+47 silly audit   'cookie-parser': [ '1.3.1' ],
+47 silly audit   'cookie-signature': [ '1.0.3', '1.0.4' ],
+47 silly audit   cookiejar: [ '2.1.4' ],
+47 silly audit   'core-util-is': [ '1.0.3' ],
+47 silly audit   'csrf-tokens': [ '2.0.0' ],
+47 silly audit   csurf: [ '1.2.2' ],
+47 silly audit   decamelize: [ '4.0.0' ],
+47 silly audit   'delayed-stream': [ '1.0.0' ],
+47 silly audit   depd: [ '0.3.0' ],
+47 silly audit   dezalgo: [ '1.0.4' ],
+47 silly audit   diff: [ '5.0.0' ],
+47 silly audit   'dunder-proto': [ '1.0.1' ],
+47 silly audit   'ee-first': [ '1.0.3' ],
+47 silly audit   'emoji-regex': [ '8.0.0' ],
+47 silly audit   errorhandler: [ '1.1.1' ],
+47 silly audit   'es-define-property': [ '1.0.1' ],
+47 silly audit   'es-errors': [ '1.3.0' ],
+47 silly audit   'es-object-atoms': [ '1.1.1' ],
+47 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+47 silly audit   escalade: [ '3.2.0' ],
+47 silly audit   'escape-html': [ '1.0.1' ],
+47 silly audit   'escape-string-regexp': [ '4.0.0' ],
+47 silly audit   express: [ '3.12.0' ],
+47 silly audit   'express-session': [ '1.5.2' ],
+47 silly audit   'uid-safe': [ '1.0.1', '1.1.0' ],
+47 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+47 silly audit   'fill-range': [ '7.1.1' ],
+47 silly audit   finalhandler: [ '0.0.2' ],
+47 silly audit   'find-up': [ '5.0.0' ],
+47 silly audit   finished: [ '1.2.2' ],
+47 silly audit   flat: [ '5.0.2' ],
+47 silly audit   'form-data': [ '4.0.5' ],
+47 silly audit   'mime-types': [ '2.1.35', '1.0.2', '1.0.0' ],
+47 silly audit   formidable: [ '2.1.5' ],
+47 silly audit   qs: [ '6.14.0', '0.6.6' ],
+47 silly audit   fresh: [ '0.2.2' ],
+47 silly audit   'fs.realpath': [ '1.0.0' ],
+47 silly audit   fsevents: [ '2.3.3' ],
+47 silly audit   'function-bind': [ '1.1.2' ],
+47 silly audit   'get-caller-file': [ '2.0.5' ],
+47 silly audit   'get-intrinsic': [ '1.3.0' ],
+47 silly audit   'get-proto': [ '1.0.1' ],
+47 silly audit   glob: [ '7.2.0' ],
+47 silly audit   'glob-parent': [ '5.1.2' ],
+47 silly audit   minimatch: [ '3.1.2', '5.0.1' ],
+47 silly audit   gopd: [ '1.2.0' ],
+47 silly audit   'has-flag': [ '4.0.0' ],
+47 silly audit   'has-symbols': [ '1.1.0' ],
+47 silly audit   'has-tostringtag': [ '1.0.2' ],
+47 silly audit   hasown: [ '2.0.2' ],
+47 silly audit   he: [ '1.2.0' ],
+47 silly audit   'iconv-lite': [ '0.4.3' ],
+47 silly audit   inflight: [ '1.0.6' ],
+47 silly audit   inherits: [ '2.0.4' ],
+47 silly audit   'ipaddr.js': [ '0.1.2' ],
+47 silly audit   'is-binary-path': [ '2.1.0' ],
+47 silly audit   'is-extglob': [ '2.1.1' ],
+47 silly audit   'is-fullwidth-code-point': [ '3.0.0' ],
+47 silly audit   'is-glob': [ '4.0.3' ],
+47 silly audit   'is-number': [ '7.0.0' ],
+47 silly audit   'is-plain-obj': [ '2.1.0' ],
+47 silly audit   'is-unicode-supported': [ '0.1.0' ],
+47 silly audit   isarray: [ '0.0.1' ],
+47 silly audit   'js-yaml': [ '4.1.0' ],
+47 silly audit   keypress: [ '0.1.0' ],
+47 silly audit   'locate-path': [ '6.0.0' ],
+47 silly audit   'log-symbols': [ '4.1.0' ],
+47 silly audit   'math-intrinsics': [ '1.1.0' ],
+47 silly audit   'media-typer': [ '0.2.0' ],
+47 silly audit   'merge-descriptors': [ '0.0.2' ],
+47 silly audit   'method-override': [ '2.0.2' ],
+47 silly audit   methods: [ '1.0.1', '1.1.2' ],
+47 silly audit   mime: [ '1.2.11', '2.6.0' ],
+47 silly audit   'mime-db': [ '1.52.0' ],
+47 silly audit   minimist: [ '0.0.8' ],
+47 silly audit   mkdirp: [ '0.5.0' ],
+47 silly audit   mocha: [ '10.2.0' ],
+47 silly audit   ms: [ '2.1.2', '2.1.3', '0.6.2' ],
+47 silly audit   morgan: [ '1.1.1' ],
+47 silly audit   multiparty: [ '3.2.9' ],
+47 silly audit   mz: [ '1.3.0' ],
+47 silly audit   nanoid: [ '3.3.3' ],
+47 silly audit   'native-or-bluebird': [ '1.1.2' ],
+47 silly audit   negotiator: [ '0.4.7' ],
+47 silly audit   'normalize-path': [ '3.0.0' ],
+47 silly audit   'object-inspect': [ '1.13.4' ],
+47 silly audit   once: [ '1.4.0' ],
+47 silly audit   'p-limit': [ '3.1.0' ],
+47 silly audit   'p-locate': [ '5.0.0' ],
+47 silly audit   parseurl: [ '1.0.1', '1.3.3' ],
+47 silly audit   'path-exists': [ '4.0.0' ],
+47 silly audit   'path-is-absolute': [ '1.0.1' ],
+47 silly audit   pause: [ '0.0.1' ],
+47 silly audit   picomatch: [ '2.3.1' ],
+47 silly audit   'proxy-addr': [ '1.0.1' ],
+47 silly audit   randombytes: [ '2.1.0' ],
+47 silly audit   'range-parser': [ '1.0.0' ],
+47 silly audit   'raw-body': [ '1.2.2' ],
+47 silly audit   'readable-stream': [ '1.1.14' ],
+47 silly audit   readdirp: [ '3.6.0' ],
+47 silly audit   'require-directory': [ '2.1.1' ],
+47 silly audit   'response-time': [ '2.0.0' ],
+47 silly audit   rndm: [ '1.2.0' ],
+47 silly audit   'safe-buffer': [ '5.2.1' ],
+47 silly audit   scmp: [ '0.0.3' ],
+47 silly audit   semver: [ '7.7.3' ],
+47 silly audit   send: [ '0.4.3' ],
+47 silly audit   'serialize-javascript': [ '6.0.0' ],
+47 silly audit   'serve-favicon': [ '2.0.1' ],
+47 silly audit   'serve-index': [ '1.1.6' ],
+47 silly audit   'serve-static': [ '1.2.3' ],
+47 silly audit   'side-channel': [ '1.1.0' ],
+47 silly audit   'side-channel-list': [ '1.0.0' ],
+47 silly audit   'side-channel-map': [ '1.0.1' ],
+47 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+47 silly audit   'stream-counter': [ '0.2.0' ],
+47 silly audit   string_decoder: [ '0.10.31' ],
+47 silly audit   'string-width': [ '4.2.3' ],
+47 silly audit   'strip-ansi': [ '6.0.1' ],
+47 silly audit   'strip-json-comments': [ '3.1.1' ],
+47 silly audit   superagent: [ '8.1.2' ],
+47 silly audit   supertest: [ '6.3.3' ],
+47 silly audit   thenify: [ '3.3.1' ],
+47 silly audit   'thenify-all': [ '1.6.0' ],
+47 silly audit   'to-regex-range': [ '5.0.1' ],
+47 silly audit   'type-is': [ '1.3.1' ],
+47 silly audit   'utils-merge': [ '1.0.0' ],
+47 silly audit   vhost: [ '2.0.0' ],
+47 silly audit   workerpool: [ '6.2.1' ],
+47 silly audit   'wrap-ansi': [ '7.0.0' ],
+47 silly audit   wrappy: [ '1.0.2' ],
+47 silly audit   y18n: [ '5.0.8' ],
+47 silly audit   yargs: [ '16.2.0' ],
+47 silly audit   'yargs-parser': [ '20.2.4' ],
+47 silly audit   'yargs-unparser': [ '2.0.0' ],
+47 silly audit   'yocto-queue': [ '0.1.0' ]
+47 silly audit }
+48 verbose reify failed optional dependency /home/ubuntu/node_modules/fsevents
+49 silly reify mark deleted [ '/home/ubuntu/node_modules/fsevents' ]
+50 timing reifyNode:node_modules/fsevents Completed in 48ms
+51 timing reify:unpack Completed in 48ms
+52 timing reify:unretire Completed in 1ms
+53 timing build:queue Completed in 6ms
+54 timing build:deps Completed in 7ms
+55 timing build Completed in 7ms
+56 timing reify:build Completed in 7ms
+57 timing reify:trash Completed in 1ms
+58 timing reify:save Completed in 80ms
+59 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 490ms
+60 timing auditReport:getReport Completed in 499ms
+61 silly audit report {
+61 silly audit report   'base64-url': [
+61 silly audit report     {
+61 silly audit report       id: 1090859,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-j4mr-9xw3-c9jx',
+61 silly audit report       title: 'Out-of-bounds Read in base64-url',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<2.0.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'basic-auth-connect': [
+61 silly audit report     {
+61 silly audit report       id: 1099800,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-7p89-p6hx-q4fw',
+61 silly audit report       title: "basic-auth-connect's callback uses time unsafe string comparison",
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<1.1.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'body-parser': [
+61 silly audit report     {
+61 silly audit report       id: 1099520,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-qwcr-r2fm-qrc7',
+61 silly audit report       title: 'body-parser vulnerable to denial of service when url encoding is enabled',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<1.20.3',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   debug: [
+61 silly audit report     {
+61 silly audit report       id: 1094457,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-9vvw-cc9w-f27h',
+61 silly audit report       title: 'debug Inefficient Regular Expression Complexity vulnerability',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<2.6.9',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1096795,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-gxpj-cx7g-858c',
+61 silly audit report       title: 'Regular Expression Denial of Service in debug',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<2.6.9',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'on-headers': [
+61 silly audit report     {
+61 silly audit report       id: 1106812,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-76c9-3jph-rj3q',
+61 silly audit report       title: 'on-headers is vulnerable to http response header manipulation',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<1.1.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   cookie: [
+61 silly audit report     {
+61 silly audit report       id: 1103907,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-pxg6-pf52-xh8x',
+61 silly audit report       title: 'cookie accepts cookie name, path, and domain with out of bounds characters',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<0.7.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'cookie-signature': [
+61 silly audit report     {
+61 silly audit report       id: 1088307,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-92vm-wfm5-mxvv',
+61 silly audit report       title: 'cookie-signature Timing Attack',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<1.0.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   express: [
+61 silly audit report     {
+61 silly audit report       id: 1099969,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-jj78-5fmv-mv28',
+61 silly audit report       title: 'Express Open Redirect vulnerability',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '>=3.4.5 <4.0.0-rc1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1100530,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-qw6h-vgh9-j6wx',
+61 silly audit report       title: 'express vulnerable to XSS via response.redirect()',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<4.20.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1101381,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-cm5g-3pgc-8rg4',
+61 silly audit report       title: 'Express ressource injection',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<=3.21.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1096820,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-rv95-896h-c2vc',
+61 silly audit report       title: 'Express.js Open Redirect in malformed URLs',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<4.19.2',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   qs: [
+61 silly audit report     {
+61 silly audit report       id: 1104115,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-hrpp-h998-j3pp',
+61 silly audit report       title: 'qs vulnerable to Prototype Pollution',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<6.2.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1087527,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-gqgv-6jq5-jjj9',
+61 silly audit report       title: 'Prototype Pollution Protection Bypass in qs',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<6.0.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1090967,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-f9cm-p3w6-xvr3',
+61 silly audit report       title: 'Denial-of-Service Extended Event Loop Blocking in qs',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<1.0.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1091683,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-jjv7-qpx3-h62q',
+61 silly audit report       title: 'Denial-of-Service Memory Exhaustion in qs',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<1.0.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   fresh: [
+61 silly audit report     {
+61 silly audit report       id: 1093570,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-9qj9-36jm-prpv',
+61 silly audit report       title: 'Regular Expression Denial of Service in fresh',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<0.5.2',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'js-yaml': [
+61 silly audit report     {
+61 silly audit report       id: 1109802,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-mh29-5h37-fv8m',
+61 silly audit report       title: 'js-yaml has prototype pollution in merge (<<)',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '>=4.0.0 <4.1.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'method-override': [
+61 silly audit report     {
+61 silly audit report       id: 1093677,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-qx2f-477c-35rq',
+61 silly audit report       title: 'method-override ReDoS when untrusted user input passed into X-HTTP-Method-Override header',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '>=2.0.0 <2.3.10',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   mime: [
+61 silly audit report     {
+61 silly audit report       id: 1093780,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-wrvr-8mpx-r7pp',
+61 silly audit report       title: 'mime Regular Expression Denial of Service when MIME lookup performed on untrusted user input',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<1.4.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   minimist: [
+61 silly audit report     {
+61 silly audit report       id: 1097677,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-xvch-5gv4-984h',
+61 silly audit report       title: 'Prototype Pollution in minimist',
+61 silly audit report       severity: 'critical',
+61 silly audit report       vulnerable_versions: '<0.2.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1096466,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-vh95-rmgr-6w4m',
+61 silly audit report       title: 'Prototype Pollution in minimist',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<0.2.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   ms: [
+61 silly audit report     {
+61 silly audit report       id: 1109573,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-w9mr-4mfr-499f',
+61 silly audit report       title: 'Vercel ms Inefficient Regular Expression Complexity vulnerability',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<2.0.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1098340,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-3fx5-fwvr-xrjg',
+61 silly audit report       title: 'Regular Expression Denial of Service in ms',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<0.7.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   morgan: [
+61 silly audit report     {
+61 silly audit report       id: 1093804,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-gwg9-rgvj-4h5j',
+61 silly audit report       title: 'Code Injection in morgan',
+61 silly audit report       severity: 'critical',
+61 silly audit report       vulnerable_versions: '<1.9.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   nanoid: [
+61 silly audit report     {
+61 silly audit report       id: 1109563,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-mwcw-c2x4-8c55',
+61 silly audit report       title: 'Predictable results in nanoid generation when given non-integer values',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<3.3.8',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   negotiator: [
+61 silly audit report     {
+61 silly audit report       id: 1090969,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-7mc5-chhp-fmc3',
+61 silly audit report       title: 'Regular Expression Denial of Service in negotiator',
+61 silly audit report       severity: 'high',
+61 silly audit report       vulnerable_versions: '<0.6.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   send: [
+61 silly audit report     {
+61 silly audit report       id: 1109556,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-m6fv-jmcg-4jfg',
+61 silly audit report       title: 'send vulnerable to template injection that can lead to XSS',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<0.19.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1094854,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-jgqf-hwc5-hh37',
+61 silly audit report       title: 'Root Path Disclosure in send',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<0.11.1',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1091007,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-xwg4-93c6-3h42',
+61 silly audit report       title: 'Directory Traversal in send',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<0.8.4',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'serialize-javascript': [
+61 silly audit report     {
+61 silly audit report       id: 1111050,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-76p7-773f-r4q5',
+61 silly audit report       title: 'Cross-site Scripting (XSS) in serialize-javascript',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '>=6.0.0 <6.0.2',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'serve-index': [
+61 silly audit report     {
+61 silly audit report       id: 1094538,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-v633-x5vv-hqwc',
+61 silly audit report       title: 'Cross-Site Scripting in serve-index',
+61 silly audit report       severity: 'moderate',
+61 silly audit report       vulnerable_versions: '<1.6.3',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ],
+61 silly audit report   'serve-static': [
+61 silly audit report     {
+61 silly audit report       id: 1100528,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-cm22-4g7w-348p',
+61 silly audit report       title: 'serve-static vulnerable to template injection that can lead to XSS',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<1.16.0',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     },
+61 silly audit report     {
+61 silly audit report       id: 1090831,
+61 silly audit report       url: 'https://github.com/advisories/GHSA-c3x7-gjmx-r2ff',
+61 silly audit report       title: 'Open Redirect in serve-static',
+61 silly audit report       severity: 'low',
+61 silly audit report       vulnerable_versions: '<1.6.5',
+61 silly audit report       cwe: [Array],
+61 silly audit report       cvss: [Object]
+61 silly audit report     }
+61 silly audit report   ]
+61 silly audit report }
+62 timing metavuln:cache:get:security-advisory:base64-url:X3/TDUv+PxiemRYOXdv+KBxeaVmv9xybfxglLrG0OCNRAs0PCmu1SlKnQ/4Ae+27JFK1D6zmXzkdO+iy+svnuQ== Completed in 33ms
+63 timing metavuln:cache:get:security-advisory:basic-auth-connect:r6mekCEkI2QSMCGvv2ykqHhL4OFJxelxM5yJA+MzP6O/OAZ1b98MFKwoW/crKAn3sIdFZK+3zkShV9Dj4DmAEg== Completed in 32ms
+64 timing metavuln:cache:get:security-advisory:body-parser:uoEU0GS6gk35ZdcQ5nagZYzZcDz5Th0PEvPIVa8rzwbO20pRdxYbAhpIm6Wc5MALXoWb1C4X8WqCtH02U0Wo1A== Completed in 32ms
+65 timing metavuln:cache:get:security-advisory:debug:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 32ms
+66 timing metavuln:cache:get:security-advisory:debug:T7SD5O0puJcxkdT/91PXDGEYnraNqDqVwCj9elfwvCJK1CGPj1zYNcsts2SBIoTAw7DaXtKexDYdBGQk0QDWKQ== Completed in 32ms
+67 timing metavuln:cache:get:security-advisory:on-headers:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 31ms
+68 timing metavuln:cache:get:security-advisory:cookie:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 31ms
+69 timing metavuln:cache:get:security-advisory:cookie-signature:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 30ms
+70 timing metavuln:cache:get:security-advisory:express:9VaSBZxwNvVVny+5fyH8IEWwVLQ+yZoVvSWhz4MpJGMzX/VTjUsIljxza/nM156HC/Xt5t8kZjxH11C5t35vIA== Completed in 30ms
+71 timing metavuln:cache:get:security-advisory:express:Y6ACp2DmYM+0HQ/I8CvEhLQJwNp8DOoQ76C8ObH06Y0qG40PIuVRmOi3OWzwUOTASTLCIWqeicWSO/acR3aaGQ== Completed in 31ms
+72 timing metavuln:cache:get:security-advisory:express:JtRV9zNAKOQVvypdPk/NuiF3Sq75h4bOrTUUBOKUjJGa/RT/nHx7UGCJTKqK80XetDVNJyzCDvY0x9zw57EA1g== Completed in 30ms
+73 timing metavuln:cache:get:security-advisory:express:lBXrUDHGQ8w6TsFbfO+dIpiL3mSEKXOF2OuvW+b7kHxIhUYJTgPXfCu70PLwR+5DiyOmPyeCmimiWIYaeIPBdw== Completed in 30ms
+74 timing metavuln:cache:get:security-advisory:qs:P9CRgoz+q94czIrZWQpRmAEQaQP79UjjaCH47vlPhPFb9mTKUSIFV7sdHMvOb5Vo1ItG92TShC02ITfPo+xMXw== Completed in 30ms
+75 timing metavuln:cache:get:security-advisory:qs:Ep2n85L+dRCmkbbV0iUVy3iIfKCcx9A3zAztRBicW75HPyjBZvL8BtcD08BWPHxSQB1zYZWjEaBb0GI3KDUKSw== Completed in 30ms
+76 timing metavuln:cache:get:security-advisory:qs:KSWbpM7qhNVlafWc+7L8TPzrZHu1dx82Lqkk7B2HfrPs1bkIteZ3UOy7F1P/qSIMJ2a2uL6qPpEDCGnGgYAVxw== Completed in 30ms
+77 timing metavuln:cache:get:security-advisory:qs:AbJ700RQP4KS4H7GZFh7WNBZI+0DJ3PaGJtbne2jsWsQwvLfArnZiWZV0IBg/7WsvM690aq/2jP3ifH6ohRwbA== Completed in 30ms
+78 timing metavuln:cache:get:security-advisory:fresh:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 30ms
+79 timing metavuln:cache:get:security-advisory:js-yaml:yGSj5274Ams433CsyehDD+P4WUKyuLOpK//TbH3mEQCEFPIfftI6xf9Dn6ja4Gk3wbxesLSyk27RheFgsrhZaw== Completed in 30ms
+80 timing metavuln:cache:get:security-advisory:method-override:twSFLyvaB1y+1lowQjMb3UKZtStFWui9APh9GrfYs6Jrw4bN3cYE2wRYS1uP8gSYkXPJTCfVDT3g9hgX/dB64w== Completed in 29ms
+81 timing metavuln:cache:get:security-advisory:mime:zVHyi7/sEflaLtWgw9fX87IE0k3BYjinPSQi7MAn9/XzXoBfVKehfu1d00iTET00uEdAb/qByBTfYH622f77OQ== Completed in 29ms
+82 timing metavuln:cache:get:security-advisory:minimist:QimlM5Z6RrlJkvnLve505LPmyXiRKjlmN2wsiL9+HewfCu+Fa13/XaY2fHzsWFIjaoVa5OLkSeRydwJ9iPePvQ== Completed in 29ms
+83 timing metavuln:cache:get:security-advisory:minimist:rIccfKG/WgGQHCq61vlHWGeeRSnFST18fFsFAPa1Q+DaBX3wJ5inrhpj/FqqHv0K1bfrQHIcbJH1R0VYw1sW5g== Completed in 28ms
+84 timing metavuln:cache:get:security-advisory:ms:SrD9gtKXudMUd+9xgP6q3RW0zJ757EqZnGzGOBU/37HAwnZc5ircG/7YQHav/ET3Po7jMS+avYqhB0WRMwxEwg== Completed in 28ms
+85 timing metavuln:cache:get:security-advisory:ms:cdEmlNDG11GCoE8GQtCGQCby6Yc6ic/nyCyyMhMdXa/uaVNtfXJFyW+UQM7+7n5P8eyZP4p7f7466rxYTYK1rg== Completed in 28ms
+86 timing metavuln:cache:get:security-advisory:morgan:2AkhNZDViNlVPawIP3ASa5pTqoB56jm5DiQPLVYIpEjvlBvk9oDxOze7jQkEehVH++iU6kaHBETM5oBeBjOVMA== Completed in 29ms
+87 timing metavuln:cache:get:security-advisory:nanoid:SvMVdtEUVO5ESues2DL9aEFMy6oMG+saOn/tNitKJcx7q7CvMfC5ZcstpC8dbnZl5KL/q/3pYBvQrAPBFsC+nQ== Completed in 29ms
+88 timing metavuln:cache:get:security-advisory:negotiator:Gop3mCNCBqfH49G0gKz6KKRQVg9mZ3AOBWoYjEvG5fCAKUYs0dvXBKzn3J5z8KLcY6WQiegf/JnO287dn+HB7Q== Completed in 28ms
+89 timing metavuln:cache:get:security-advisory:send:8NP35PpfDEVbqnzPdc9zuVQOxwpjeCWA/vn7Q9SplgLVmZPjGaDssuEM0QllxNS2U4IM79h+Qp8GEO0schn/xw== Completed in 28ms
+90 timing metavuln:cache:get:security-advisory:send:9zvolvjZMkSNCwLX0MQHIgdFtr5nqoAm2XRPaTWbSI7D/OfjAqwjKWBnhIiao27mzvak4+UXMITYmVWouQh0bQ== Completed in 28ms
+91 timing metavuln:cache:get:security-advisory:send:F2X5shF0FeFYD1MUtVlC95oIIh3C45kZ8VeWXqMJpsK0CM8nBdOVigHVdkj2PnOtn24MnEYqH6Wfio10OykrJw== Completed in 28ms
+92 timing metavuln:cache:get:security-advisory:serialize-javascript:3lRnq6xMnbnAKCSL1U7jB7mIOJFF9OWZle8XDwBSXb1J4Zr2VJ1R++zbT/I6rQ1pzI7rgb4ppauuGPbiJTA0Cw== Completed in 27ms
+93 timing metavuln:cache:get:security-advisory:serve-index:sRw9hhXzn3ATKqH8HB/V6WI9YkHSnyMgKJY+Qttux3edVRl6nMieKjiw7MXJC3oyDeTvgfzd+o72eaNv6bJJ9w== Completed in 27ms
+94 timing metavuln:cache:get:security-advisory:serve-static:VyBBWzRCPk4QPwU71mkZJ+QZdwW0bnbx/lUJDdvhij3t67jGrB4z2A5Ryyta1VjZgpmZ9kuyannc46B7jSSuiQ== Completed in 26ms
+95 timing metavuln:cache:get:security-advisory:serve-static:hqp9liz3N3PeMU7sYdm5PQwa83LMlzGLAZfSa8epfNDYpcn9wng5ilGCJ/KiIjuZpt3O4mykyfO08GSCpaHBNA== Completed in 26ms
+96 http fetch GET 200 https://registry.npmjs.org/base64-url 70ms (cache hit)
+97 timing metavuln:packument:base64-url Completed in 72ms
+98 timing metavuln:load:security-advisory:base64-url:1090859 Completed in 0ms
+99 timing metavuln:calculate:security-advisory:base64-url:1090859 Completed in 73ms
+100 http fetch GET 200 https://registry.npmjs.org/basic-auth-connect 71ms (cache hit)
+101 timing metavuln:packument:basic-auth-connect Completed in 72ms
+102 timing metavuln:load:security-advisory:basic-auth-connect:1099800 Completed in 0ms
+103 timing metavuln:calculate:security-advisory:basic-auth-connect:1099800 Completed in 72ms
+104 http fetch GET 200 https://registry.npmjs.org/debug 71ms (cache hit)
+105 timing metavuln:packument:debug Completed in 72ms
+106 timing metavuln:load:security-advisory:debug:1094457 Completed in 1ms
+107 timing metavuln:calculate:security-advisory:debug:1094457 Completed in 73ms
+108 timing metavuln:load:security-advisory:debug:1096795 Completed in 1ms
+109 timing metavuln:calculate:security-advisory:debug:1096795 Completed in 74ms
+110 http fetch GET 200 https://registry.npmjs.org/body-parser 74ms (cache hit)
+111 timing metavuln:packument:body-parser Completed in 76ms
+112 timing metavuln:load:security-advisory:body-parser:1099520 Completed in 2ms
+113 timing metavuln:calculate:security-advisory:body-parser:1099520 Completed in 78ms
+114 http fetch GET 200 https://registry.npmjs.org/on-headers 77ms (cache hit)
+115 timing metavuln:packument:on-headers Completed in 78ms
+116 timing metavuln:load:security-advisory:on-headers:1106812 Completed in 0ms
+117 timing metavuln:calculate:security-advisory:on-headers:1106812 Completed in 78ms
+118 http fetch GET 200 https://registry.npmjs.org/cookie 78ms (cache hit)
+119 timing metavuln:packument:cookie Completed in 78ms
+120 timing metavuln:load:security-advisory:cookie:1103907 Completed in 1ms
+121 timing metavuln:calculate:security-advisory:cookie:1103907 Completed in 79ms
+122 http fetch GET 200 https://registry.npmjs.org/cookie-signature 78ms (cache hit)
+123 timing metavuln:packument:cookie-signature Completed in 78ms
+124 timing metavuln:load:security-advisory:cookie-signature:1088307 Completed in 0ms
+125 timing metavuln:calculate:security-advisory:cookie-signature:1088307 Completed in 79ms
+126 http fetch GET 200 https://registry.npmjs.org/express 79ms (cache hit)
+127 timing metavuln:packument:express Completed in 83ms
+128 timing metavuln:load:security-advisory:express:1099969 Completed in 2ms
+129 timing metavuln:calculate:security-advisory:express:1099969 Completed in 85ms
+130 timing metavuln:load:security-advisory:express:1100530 Completed in 4ms
+131 timing metavuln:calculate:security-advisory:express:1100530 Completed in 89ms
+132 timing metavuln:load:security-advisory:express:1101381 Completed in 2ms
+133 timing metavuln:calculate:security-advisory:express:1101381 Completed in 90ms
+134 timing metavuln:load:security-advisory:express:1096820 Completed in 3ms
+135 timing metavuln:calculate:security-advisory:express:1096820 Completed in 93ms
+136 http fetch GET 200 https://registry.npmjs.org/qs 97ms (cache hit)
+137 timing metavuln:packument:qs Completed in 98ms
+138 timing metavuln:load:security-advisory:qs:1104115 Completed in 1ms
+139 timing metavuln:calculate:security-advisory:qs:1104115 Completed in 99ms
+140 timing metavuln:load:security-advisory:qs:1087527 Completed in 2ms
+141 timing metavuln:calculate:security-advisory:qs:1087527 Completed in 101ms
+142 timing metavuln:load:security-advisory:qs:1090967 Completed in 1ms
+143 timing metavuln:calculate:security-advisory:qs:1090967 Completed in 102ms
+144 timing metavuln:load:security-advisory:qs:1091683 Completed in 0ms
+145 timing metavuln:calculate:security-advisory:qs:1091683 Completed in 101ms
+146 http fetch GET 200 https://registry.npmjs.org/fresh 102ms (cache hit)
+147 timing metavuln:packument:fresh Completed in 102ms
+148 timing metavuln:load:security-advisory:fresh:1093570 Completed in 0ms
+149 timing metavuln:calculate:security-advisory:fresh:1093570 Completed in 102ms
+150 http fetch GET 200 https://registry.npmjs.org/method-override 102ms (cache hit)
+151 timing metavuln:packument:method-override Completed in 102ms
+152 timing metavuln:load:security-advisory:method-override:1093677 Completed in 0ms
+153 timing metavuln:calculate:security-advisory:method-override:1093677 Completed in 102ms
+154 http fetch GET 200 https://registry.npmjs.org/mime 102ms (cache hit)
+155 timing metavuln:packument:mime Completed in 103ms
+156 timing metavuln:load:security-advisory:mime:1093780 Completed in 0ms
+157 timing metavuln:calculate:security-advisory:mime:1093780 Completed in 103ms
+158 http fetch GET 200 https://registry.npmjs.org/minimist 103ms (cache hit)
+159 timing metavuln:packument:minimist Completed in 104ms
+160 timing metavuln:load:security-advisory:minimist:1097677 Completed in 0ms
+161 timing metavuln:calculate:security-advisory:minimist:1097677 Completed in 104ms
+162 timing metavuln:load:security-advisory:minimist:1096466 Completed in 0ms
+163 timing metavuln:calculate:security-advisory:minimist:1096466 Completed in 103ms
+164 http fetch GET 200 https://registry.npmjs.org/ms 104ms (cache hit)
+165 timing metavuln:packument:ms Completed in 104ms
+166 timing metavuln:load:security-advisory:ms:1109573 Completed in 1ms
+167 timing metavuln:calculate:security-advisory:ms:1109573 Completed in 105ms
+168 timing metavuln:load:security-advisory:ms:1098340 Completed in 0ms
+169 timing metavuln:calculate:security-advisory:ms:1098340 Completed in 105ms
+170 http fetch GET 200 https://registry.npmjs.org/morgan 105ms (cache hit)
+171 timing metavuln:packument:morgan Completed in 105ms
+172 timing metavuln:load:security-advisory:morgan:1093804 Completed in 1ms
+173 timing metavuln:calculate:security-advisory:morgan:1093804 Completed in 106ms
+174 http fetch GET 200 https://registry.npmjs.org/nanoid 105ms (cache hit)
+175 timing metavuln:packument:nanoid Completed in 106ms
+176 timing metavuln:load:security-advisory:nanoid:1109563 Completed in 1ms
+177 timing metavuln:calculate:security-advisory:nanoid:1109563 Completed in 108ms
+178 http fetch GET 200 https://registry.npmjs.org/negotiator 107ms (cache hit)
+179 timing metavuln:packument:negotiator Completed in 108ms
+180 timing metavuln:load:security-advisory:negotiator:1090969 Completed in 0ms
+181 timing metavuln:calculate:security-advisory:negotiator:1090969 Completed in 108ms
+182 http fetch GET 200 https://registry.npmjs.org/js-yaml 111ms (cache hit)
+183 timing metavuln:packument:js-yaml Completed in 112ms
+184 timing metavuln:load:security-advisory:js-yaml:1109802 Completed in 0ms
+185 timing metavuln:calculate:security-advisory:js-yaml:1109802 Completed in 112ms
+186 http fetch GET 200 https://registry.npmjs.org/send 109ms (cache hit)
+187 timing metavuln:packument:send Completed in 110ms
+188 timing metavuln:load:security-advisory:send:1109556 Completed in 1ms
+189 timing metavuln:calculate:security-advisory:send:1109556 Completed in 111ms
+190 timing metavuln:load:security-advisory:send:1094854 Completed in 0ms
+191 timing metavuln:calculate:security-advisory:send:1094854 Completed in 111ms
+192 timing metavuln:load:security-advisory:send:1091007 Completed in 0ms
+193 timing metavuln:calculate:security-advisory:send:1091007 Completed in 111ms
+194 http fetch GET 200 https://registry.npmjs.org/serialize-javascript 111ms (cache hit)
+195 timing metavuln:packument:serialize-javascript Completed in 111ms
+196 timing metavuln:load:security-advisory:serialize-javascript:1111050 Completed in 0ms
+197 timing metavuln:calculate:security-advisory:serialize-javascript:1111050 Completed in 112ms
+198 http fetch GET 200 https://registry.npmjs.org/serve-static 110ms (cache hit)
+199 timing metavuln:packument:serve-static Completed in 115ms
+200 timing metavuln:load:security-advisory:serve-static:1100528 Completed in 1ms
+201 timing metavuln:calculate:security-advisory:serve-static:1100528 Completed in 116ms
+202 timing metavuln:load:security-advisory:serve-static:1090831 Completed in 0ms
+203 timing metavuln:calculate:security-advisory:serve-static:1090831 Completed in 116ms
+204 http fetch GET 200 https://registry.npmjs.org/serve-index 118ms (cache hit)
+205 timing metavuln:packument:serve-index Completed in 118ms
+206 timing metavuln:load:security-advisory:serve-index:1094538 Completed in 0ms
+207 timing metavuln:calculate:security-advisory:serve-index:1094538 Completed in 120ms
+208 timing metavuln:cache:get:security-advisory:csrf-tokens:+CHKRW/zAKFAgHq5rsienkZbNpetSfCSXiIDfU1GI/9qhpQn41T7aQ8scU/aSfqynV7syfRuPzxWScw0d/tgXw== Completed in 7ms
+209 timing metavuln:cache:get:security-advisory:uid-safe:57TnUPpEnwvfmMGlR8roTMzIC6MG9ns8V0UxdjEb/Tum5VTpGs6yaD33rlC9fb8DE5wrXpKdjoWW003AiKN92w== Completed in 6ms
+210 http fetch GET 200 https://registry.npmjs.org/csrf-tokens 11ms (cache hit)
+211 timing metavuln:packument:csrf-tokens Completed in 11ms
+212 timing metavuln:load:security-advisory:csrf-tokens:X3/TDUv+PxiemRYOXdv+KBxeaVmv9xybfxglLrG0OCNRAs0PCmu1SlKnQ/4Ae+27JFK1D6zmXzkdO+iy+svnuQ== Completed in 0ms
+213 timing metavuln:calculate:security-advisory:csrf-tokens:X3/TDUv+PxiemRYOXdv+KBxeaVmv9xybfxglLrG0OCNRAs0PCmu1SlKnQ/4Ae+27JFK1D6zmXzkdO+iy+svnuQ== Completed in 11ms
+214 http fetch GET 200 https://registry.npmjs.org/uid-safe 11ms (cache hit)
+215 timing metavuln:packument:uid-safe Completed in 11ms
+216 timing metavuln:load:security-advisory:uid-safe:X3/TDUv+PxiemRYOXdv+KBxeaVmv9xybfxglLrG0OCNRAs0PCmu1SlKnQ/4Ae+27JFK1D6zmXzkdO+iy+svnuQ== Completed in 0ms
+217 timing metavuln:calculate:security-advisory:uid-safe:X3/TDUv+PxiemRYOXdv+KBxeaVmv9xybfxglLrG0OCNRAs0PCmu1SlKnQ/4Ae+27JFK1D6zmXzkdO+iy+svnuQ== Completed in 11ms
+218 timing metavuln:cache:get:security-advisory:connect:7riNQP9ffwFgyWBJbK9XhpV/tUmeazXqTis0cbuNReyZmq+KeIaq4+w9X5jNacs0aXewO6XtZwPuitmYtrw/dg== Completed in 2ms
+219 http fetch GET 200 https://registry.npmjs.org/connect 4ms (cache hit)
+220 timing metavuln:packument:connect Completed in 8ms
+221 timing metavuln:load:security-advisory:connect:r6mekCEkI2QSMCGvv2ykqHhL4OFJxelxM5yJA+MzP6O/OAZ1b98MFKwoW/crKAn3sIdFZK+3zkShV9Dj4DmAEg== Completed in 1ms
+222 timing metavuln:calculate:security-advisory:connect:r6mekCEkI2QSMCGvv2ykqHhL4OFJxelxM5yJA+MzP6O/OAZ1b98MFKwoW/crKAn3sIdFZK+3zkShV9Dj4DmAEg== Completed in 9ms
+223 timing metavuln:cache:get:security-advisory:connect:sjc8E+rFDNYWm898ph8FT6UXYzV3q11PLZoNxXZLNBccVqi1tBRmQF+s5MiybYayU/r4Di+sgPe2VqYi/kW/YA== Completed in 0ms
+224 timing metavuln:load:security-advisory:connect:uoEU0GS6gk35ZdcQ5nagZYzZcDz5Th0PEvPIVa8rzwbO20pRdxYbAhpIm6Wc5MALXoWb1C4X8WqCtH02U0Wo1A== Completed in 0ms
+225 timing metavuln:calculate:security-advisory:connect:uoEU0GS6gk35ZdcQ5nagZYzZcDz5Th0PEvPIVa8rzwbO20pRdxYbAhpIm6Wc5MALXoWb1C4X8WqCtH02U0Wo1A== Completed in 1ms
+226 timing metavuln:cache:get:security-advisory:compression:oFk1+Mw86q/UBLwaW3D+ql799Oidtjg31BiDcn0VXiGUddH1+kMkXheP06kUqqjzF2qweMN/gFy9Rc1Aq0vSRw== Completed in 10ms
+227 timing metavuln:cache:get:security-advisory:connect:bSuQWlG384L5YQYf8sre8IVT4QWDURPlrrrec0nrA+O1roRx7QFLrhUlCDTzJd0/vU4+MNWQnLrod4aCvHVctg== Completed in 10ms
+228 timing metavuln:load:security-advisory:connect:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 1ms
+229 timing metavuln:calculate:security-advisory:connect:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 11ms
+230 timing metavuln:cache:get:security-advisory:connect-timeout:fRvPJhGWqCrRN8HNDqtobQUxCLnrVwnu3lH9RVVhv9kMzFW0MlCSWlkUkTdpa7+Qbwlu+2/hbpFbUa0XwKYqpg== Completed in 11ms
+231 timing metavuln:cache:get:security-advisory:express:o+Eios3ZsTVtNqY75XYXA27y6wgvMnIf+PIbZKS7cFvqOyUaJZyB86czKefgGTC+Q89xOJJ9LyYMrpdQd1p8Ag== Completed in 10ms
+232 timing metavuln:load:security-advisory:express:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 1ms
+233 timing metavuln:calculate:security-advisory:express:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 11ms
+234 timing metavuln:cache:get:security-advisory:express-session:1BzRe+hiIs7UpSDI+AUVGWiNl77SLqav1FZ8vFVmIA9bqyn5TAgOWtLFJs1XKrDZw9dvIOaP4q2wjmH6bP3Prw== Completed in 12ms
+235 timing metavuln:cache:get:security-advisory:finalhandler:xYqQdeQU8nBc0T0LD0MHnc3cWAqdThsce8GQW0i4xcK/p6mPBURHNBy9FAr2OZicDqnn9nOSSy8WSQ8kOQFilQ== Completed in 11ms
+236 timing metavuln:cache:get:security-advisory:send:9sgTxn1SSFHfwDNLgyKLgJ0qFHz/hH8mGKXSZiYzxDZ57dgsRYty0shEtBntIVEzF0DPBeHPlMkbPUHwfHhIZg== Completed in 11ms
+237 timing metavuln:load:security-advisory:send:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 0ms
+238 timing metavuln:calculate:security-advisory:send:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 11ms
+239 http fetch GET 200 https://registry.npmjs.org/compression 18ms (cache hit)
+240 timing metavuln:packument:compression Completed in 19ms
+241 timing metavuln:load:security-advisory:compression:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 0ms
+242 timing metavuln:calculate:security-advisory:compression:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 19ms
+243 http fetch GET 200 https://registry.npmjs.org/express-session 17ms (cache hit)
+244 timing metavuln:packument:express-session Completed in 19ms
+245 timing metavuln:load:security-advisory:express-session:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 0ms
+246 timing metavuln:calculate:security-advisory:express-session:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 19ms
+247 http fetch GET 200 https://registry.npmjs.org/finalhandler 18ms (cache hit)
+248 timing metavuln:packument:finalhandler Completed in 19ms
+249 timing metavuln:load:security-advisory:finalhandler:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 0ms
+250 timing metavuln:calculate:security-advisory:finalhandler:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 19ms
+251 http fetch GET 200 https://registry.npmjs.org/connect-timeout 36ms (cache hit)
+252 timing metavuln:packument:connect-timeout Completed in 42ms
+253 timing metavuln:load:security-advisory:connect-timeout:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 0ms
+254 timing metavuln:calculate:security-advisory:connect-timeout:L19jp5umgpUymLyktjMZWvkppW4QuHjtPTwoT+IVkaazB/RgihOq/nHe4DPVgPKkhnrqVzKwIHeDSswadWaXKA== Completed in 43ms
+255 timing metavuln:cache:get:security-advisory:compression:Huq7c89JK5BXQcE9DZw0MVDcGPHN59cP1la7rvM59DJxEu0MH2iAL2+Yj4XsVSVjaYaIYS5B6aMuaX1/Fn1QVQ== Completed in 11ms
+256 timing metavuln:load:security-advisory:compression:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 1ms
+257 timing metavuln:calculate:security-advisory:compression:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 12ms
+258 timing metavuln:cache:get:security-advisory:connect:xR5phJtCJdeNOD5YZzsDA8xdhbZGHAy+KTAcPDHLy4FZ9jCQmQM6mlYgnRxxjq3FHoE9V7HPjD+6KzLI5Hf8LA== Completed in 12ms
+259 timing metavuln:load:security-advisory:connect:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 0ms
+260 timing metavuln:calculate:security-advisory:connect:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 12ms
+261 timing metavuln:cache:get:security-advisory:connect-timeout:MscNxOBOJNwWGLMdJaVJIlazHcKFMThaLIPnPgXhv/AmblS5L147ztbrV/mxRDeoQp5tdXq68+CB0BrQlyUIXQ== Completed in 13ms
+262 timing metavuln:load:security-advisory:connect-timeout:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 0ms
+263 timing metavuln:calculate:security-advisory:connect-timeout:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 13ms
+264 timing metavuln:cache:get:security-advisory:express-session:wMNaFhKiShCC1n8d6Vurah9Tg+OH6hUJ0QyqEQKikAdNih2n7c9rl9FOYr1SwuYmy95c0qUaicIh2p5dg7pDSQ== Completed in 13ms
+265 timing metavuln:load:security-advisory:express-session:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 0ms
+266 timing metavuln:calculate:security-advisory:express-session:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 13ms
+267 timing metavuln:cache:get:security-advisory:response-time:rQ/MSZ4kC4FPkzQVJBV7uNXA8JAcCTBDBpcAq7fOvH9ORjtojyJxYzfAjMTatUpwG4mTV9kSv3bQq3NlgayYmQ== Completed in 13ms
+268 http fetch GET 200 https://registry.npmjs.org/response-time 14ms (cache hit)
+269 timing metavuln:packument:response-time Completed in 15ms
+270 timing metavuln:load:security-advisory:response-time:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 0ms
+271 timing metavuln:calculate:security-advisory:response-time:O+Ys/f4bZubU3jA9Sqz4HIIJaATwc83W201O653Eo/4y8FTwrgSc3mrXs4p8n7svj0OzipJYTBXXWJCgp81mSQ== Completed in 15ms
+272 timing metavuln:cache:get:security-advisory:connect:57gBhsACJsh2CQOY2XTwr2+8BjSxQfcMmYFDd9Wa/rnDhuolvVn4b/JMJFcg9Ac6tmZX1E1PwVNE9qVJvtg/KA== Completed in 2ms
+273 timing metavuln:load:security-advisory:connect:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 0ms
+274 timing metavuln:calculate:security-advisory:connect:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 3ms
+275 timing metavuln:cache:get:security-advisory:cookie-parser:wMGY3CTwe1TilEBppkXmFEhwLd0qajxRq2E+aSYE5xmodo241jSbmUsYne+laUgMsb4eY82rGeNCJeLwFX3edQ== Completed in 3ms
+276 timing metavuln:cache:get:security-advisory:express:sb5aHYxuv7oTd2v1ApotGTTuwOWqb9o3qRQ2W5Aju5V6v7nYbGS+2GR0OxQkrB3Sgzu051IbP4LwzpKgrH2WGQ== Completed in 3ms
+277 timing metavuln:load:security-advisory:express:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 1ms
+278 timing metavuln:calculate:security-advisory:express:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 4ms
+279 timing metavuln:cache:get:security-advisory:express-session:RFFw5smL0rZuDKrfLxn6699poueLzOCubLBSzyfAqaGQ6Eq4WbWvd70fXxwEsYVZTTDGSh5+AhanApzKk8vNmQ== Completed in 4ms
+280 timing metavuln:load:security-advisory:express-session:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 0ms
+281 timing metavuln:calculate:security-advisory:express-session:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 4ms
+282 http fetch GET 200 https://registry.npmjs.org/cookie-parser 5ms (cache hit)
+283 timing metavuln:packument:cookie-parser Completed in 7ms
+284 timing metavuln:load:security-advisory:cookie-parser:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 0ms
+285 timing metavuln:calculate:security-advisory:cookie-parser:EFt7h/FZLeopARa06+F2CBY5ItUm007mP/cHgZjTJZX1MeIwg3JD7toSioRoDeE8wm5VdkimqlS+CnuPhZqbIg== Completed in 7ms
+286 timing metavuln:cache:get:security-advisory:connect:qlCXxF/PKcJGHyEWi2O93twbOAZdw8TaP8CIWDElAoQKqA6nEvGljOPJUyozS5TCQAn3DnjIv3K2hwNDI2SuxQ== Completed in 2ms
+287 timing metavuln:load:security-advisory:connect:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 0ms
+288 timing metavuln:calculate:security-advisory:connect:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 2ms
+289 timing metavuln:cache:get:security-advisory:cookie-parser:VcmctPwzhLuv3SU6ZQT0d0uWxfxSwJ50fxBY+1N2+3O/fVQlcvpjjgG/PMuTCbnXwAMiDlqH02bxFEjXxnE2Tg== Completed in 2ms
+290 timing metavuln:load:security-advisory:cookie-parser:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 0ms
+291 timing metavuln:calculate:security-advisory:cookie-parser:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 2ms
+292 timing metavuln:cache:get:security-advisory:express:lYl/imjbBMeS+tGHZ7rqCYHYsrjreT+CVHBSRMiU5hQmQGCbKJ7nzuEMuPs4qsLa3cNgCOKYRH937nt2JoV6TA== Completed in 3ms
+293 timing metavuln:load:security-advisory:express:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 3ms
+294 timing metavuln:calculate:security-advisory:express:nix5hed22mSV3tmvMrK1sgyZFPdpVuYZZm/1RLw7N5h67lPKZBcvzWyAKlGxCw8wrsAiVhVqPOY3yUEL2zWWrw== Completed in 6ms
+295 timing metavuln:cache:get:security-advisory:body-parser:2pBZ7uSAb45wmUm5BznODQBGv8b8KzoW1xy8krjXkm280yrvDaq81yAlH6wWJ8KtCxSIsjW7DRhk/LfroPl2PQ== Completed in 1ms
+296 timing metavuln:load:security-advisory:body-parser:P9CRgoz+q94czIrZWQpRmAEQaQP79UjjaCH47vlPhPFb9mTKUSIFV7sdHMvOb5Vo1ItG92TShC02ITfPo+xMXw== Completed in 0ms
+297 timing metavuln:calculate:security-advisory:body-parser:P9CRgoz+q94czIrZWQpRmAEQaQP79UjjaCH47vlPhPFb9mTKUSIFV7sdHMvOb5Vo1ItG92TShC02ITfPo+xMXw== Completed in 1ms
+298 timing metavuln:cache:get:security-advisory:connect:am8bS7dQZdIBDc5tTp/YmKEVgWDRh5IjTp/bp+2nalmJPio5MYcW1GaUKwGXMMs5Rlzh0XNpqBCBXQelI4qIdQ== Completed in 2ms
+299 timing metavuln:load:security-advisory:connect:P9CRgoz+q94czIrZWQpRmAEQaQP79UjjaCH47vlPhPFb9mTKUSIFV7sdHMvOb5Vo1ItG92TShC02ITfPo+xMXw== Completed in 1ms
+300 timing metavuln:calculate:security-advisory:connect:P9CRgoz+q94czIrZWQpRmAEQaQP79UjjaCH47vlPhPFb9mTKUSIFV7sdHMvOb5Vo1ItG92TShC02ITfPo+xMXw== Completed in 3ms
+301 timing metavuln:cache:get:security-advisory:connect:SVo9QBGeskmJQ9rjA+avLPpwQwQWm/QC+0PuIIHpwJ7BM7+/Xpnrsq7SN2tDERa7OZCCSMbWEnIpvlLnJS+XPQ== Completed in 3ms
+302 timing metavuln:load:security-advisory:connect:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 5ms
+303 timing metavuln:calculate:security-advisory:connect:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 8ms
+304 timing metavuln:cache:get:security-advisory:express:sfO4AtTBJLbv4hIR5JDFvYx/X4PdzBm9AeNUeIxFFhTK7+Boa1reaiD1SzFBft2cV69nMfRk9aZgpVaYxntOLg== Completed in 8ms
+305 timing metavuln:load:security-advisory:express:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 2ms
+306 timing metavuln:calculate:security-advisory:express:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 10ms
+307 timing metavuln:cache:get:security-advisory:send:foIXBGzr76f0mDee31fZSgI7UNo0YwNX8W3u8kcC+IGrnCoIRGsfqlayDoNjmx2sRjTAfmVVP7Tzoqk4M5NP/Q== Completed in 10ms
+308 timing metavuln:load:security-advisory:send:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 1ms
+309 timing metavuln:calculate:security-advisory:send:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 11ms
+310 timing metavuln:cache:get:security-advisory:serve-favicon:qw01O0NaRpZtiPh4q16xJbFxM/ndr87cAYPfqbo16GlXejpkoTaQQAcNeBlqURdMnkcN1Hzx8epaKALXaFvavg== Completed in 11ms
+311 http fetch GET 200 https://registry.npmjs.org/serve-favicon 15ms (cache hit)
+312 timing metavuln:packument:serve-favicon Completed in 16ms
+313 timing metavuln:load:security-advisory:serve-favicon:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 0ms
+314 timing metavuln:calculate:security-advisory:serve-favicon:h7ykgtN89wQMzI+H0IsmlSMQIXSuOOi7s0Lurv1dkZgkRtZ6ljfMna/7PDitsVmf30IrPUJaPs36ESMfl520Xg== Completed in 16ms
+315 timing metavuln:cache:get:security-advisory:mocha:6u/ZCrf34aHXXR0sosmW7AqzIvXgkwKGrC1m+N0gTBK41CAfo2LSR5Rgg+c19w3yVZmZNBuDR4lS3GFtEFWhJQ== Completed in 4ms
+316 http fetch GET 200 https://registry.npmjs.org/mocha 7ms (cache hit)
+317 timing metavuln:packument:mocha Completed in 14ms
+318 timing metavuln:load:security-advisory:mocha:yGSj5274Ams433CsyehDD+P4WUKyuLOpK//TbH3mEQCEFPIfftI6xf9Dn6ja4Gk3wbxesLSyk27RheFgsrhZaw== Completed in 1ms
+319 timing metavuln:calculate:security-advisory:mocha:yGSj5274Ams433CsyehDD+P4WUKyuLOpK//TbH3mEQCEFPIfftI6xf9Dn6ja4Gk3wbxesLSyk27RheFgsrhZaw== Completed in 15ms
+320 timing metavuln:cache:get:security-advisory:connect:T4626+szZ+wOF3nQlhh4xCUroWLV+9b7u0JB1k19y1lxexDqp1o9mpP0Kui43EKBl+oB8RrZUOMpIcKpLD9byA== Completed in 0ms
+321 timing metavuln:load:security-advisory:connect:twSFLyvaB1y+1lowQjMb3UKZtStFWui9APh9GrfYs6Jrw4bN3cYE2wRYS1uP8gSYkXPJTCfVDT3g9hgX/dB64w== Completed in 0ms
+322 timing metavuln:calculate:security-advisory:connect:twSFLyvaB1y+1lowQjMb3UKZtStFWui9APh9GrfYs6Jrw4bN3cYE2wRYS1uP8gSYkXPJTCfVDT3g9hgX/dB64w== Completed in 1ms
+323 timing metavuln:cache:get:security-advisory:send:A15/AhoWONHK956xQf3dTXyQXhUgBKsLHMXwp9VmDXV5cfxxo1ECDFmcdiFkaA5ovlwSajvxREzqCVq2tqUmYA== Completed in 1ms
+324 timing metavuln:load:security-advisory:send:zVHyi7/sEflaLtWgw9fX87IE0k3BYjinPSQi7MAn9/XzXoBfVKehfu1d00iTET00uEdAb/qByBTfYH622f77OQ== Completed in 1ms
+325 timing metavuln:calculate:security-advisory:send:zVHyi7/sEflaLtWgw9fX87IE0k3BYjinPSQi7MAn9/XzXoBfVKehfu1d00iTET00uEdAb/qByBTfYH622f77OQ== Completed in 3ms
+326 timing metavuln:cache:get:security-advisory:mkdirp:8D65IKszMyM3EEdZ4p4aTVGoyY96MZh/JoJyPAs+VTuW6OMYNmhRZ8rWWlisMoj+vosQXayIm02FiyBEYiWXQQ== Completed in 1ms
+327 http fetch GET 200 https://registry.npmjs.org/mkdirp 3ms (cache hit)
+328 timing metavuln:packument:mkdirp Completed in 3ms
+329 timing metavuln:load:security-advisory:mkdirp:QimlM5Z6RrlJkvnLve505LPmyXiRKjlmN2wsiL9+HewfCu+Fa13/XaY2fHzsWFIjaoVa5OLkSeRydwJ9iPePvQ== Completed in 1ms
+330 timing metavuln:calculate:security-advisory:mkdirp:QimlM5Z6RrlJkvnLve505LPmyXiRKjlmN2wsiL9+HewfCu+Fa13/XaY2fHzsWFIjaoVa5OLkSeRydwJ9iPePvQ== Completed in 4ms
+331 timing metavuln:cache:get:security-advisory:debug:6tE+5RxW2qGMGLRygT9yTMR1f8FEt5+asdGFsYIMlwQ+bnGQoEmZK/jFRzIFP4lEpzMVbVgEI7N1K/RacvQ+dg== Completed in 0ms
+332 timing metavuln:load:security-advisory:debug:SrD9gtKXudMUd+9xgP6q3RW0zJ757EqZnGzGOBU/37HAwnZc5ircG/7YQHav/ET3Po7jMS+avYqhB0WRMwxEwg== Completed in 1ms
+333 timing metavuln:calculate:security-advisory:debug:SrD9gtKXudMUd+9xgP6q3RW0zJ757EqZnGzGOBU/37HAwnZc5ircG/7YQHav/ET3Po7jMS+avYqhB0WRMwxEwg== Completed in 1ms
+334 timing metavuln:cache:get:security-advisory:connect:toBYMdjHFh9yMa/tf+wAeWZYtDdq38pcUgK/CZbEobXVDEXiLUCffmoLhHwMPGxDECoavSLqVpeomM27JIJ2kQ== Completed in 2ms
+335 timing metavuln:load:security-advisory:connect:2AkhNZDViNlVPawIP3ASa5pTqoB56jm5DiQPLVYIpEjvlBvk9oDxOze7jQkEehVH++iU6kaHBETM5oBeBjOVMA== Completed in 1ms
+336 timing metavuln:calculate:security-advisory:connect:2AkhNZDViNlVPawIP3ASa5pTqoB56jm5DiQPLVYIpEjvlBvk9oDxOze7jQkEehVH++iU6kaHBETM5oBeBjOVMA== Completed in 3ms
+337 timing metavuln:cache:get:security-advisory:mocha:+n3NkkRtgRws6lcLjtpjLPoblQ6WChA7Kawv1Jv8ZzKshv6QAhekbXagITFXDCLiH4ZFbbCkm7f8qj5reWJCLw== Completed in 2ms
+338 timing metavuln:load:security-advisory:mocha:SvMVdtEUVO5ESues2DL9aEFMy6oMG+saOn/tNitKJcx7q7CvMfC5ZcstpC8dbnZl5KL/q/3pYBvQrAPBFsC+nQ== Completed in 0ms
+339 timing metavuln:calculate:security-advisory:mocha:SvMVdtEUVO5ESues2DL9aEFMy6oMG+saOn/tNitKJcx7q7CvMfC5ZcstpC8dbnZl5KL/q/3pYBvQrAPBFsC+nQ== Completed in 2ms
+340 timing metavuln:cache:get:security-advisory:accepts:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 3ms
+341 http fetch GET 200 https://registry.npmjs.org/accepts 6ms (cache hit)
+342 timing metavuln:packument:accepts Completed in 8ms
+343 timing metavuln:load:security-advisory:accepts:Gop3mCNCBqfH49G0gKz6KKRQVg9mZ3AOBWoYjEvG5fCAKUYs0dvXBKzn3J5z8KLcY6WQiegf/JnO287dn+HB7Q== Completed in 0ms
+344 timing metavuln:calculate:security-advisory:accepts:Gop3mCNCBqfH49G0gKz6KKRQVg9mZ3AOBWoYjEvG5fCAKUYs0dvXBKzn3J5z8KLcY6WQiegf/JnO287dn+HB7Q== Completed in 8ms
+345 timing metavuln:cache:get:security-advisory:express:icN4Z/CnJ3HexuuTzhvyFELlcl9Ayp336wmeTAuWjfT/hbRPW+ZwueDz6SD9ycRuIKM/WmBUFAjzHNHL3NFgtQ== Completed in 1ms
+346 timing metavuln:load:security-advisory:express:8NP35PpfDEVbqnzPdc9zuVQOxwpjeCWA/vn7Q9SplgLVmZPjGaDssuEM0QllxNS2U4IM79h+Qp8GEO0schn/xw== Completed in 1ms
+347 timing metavuln:calculate:security-advisory:express:8NP35PpfDEVbqnzPdc9zuVQOxwpjeCWA/vn7Q9SplgLVmZPjGaDssuEM0QllxNS2U4IM79h+Qp8GEO0schn/xw== Completed in 2ms
+348 timing metavuln:cache:get:security-advisory:serve-static:VMA9Xvj5QO+jz0WZF77roG80h0vr8/yqXqCDcQHHVJmej+4wy5CoagzzI0fzX0hekO2hxhcidoF4uBR9z8aY1Q== Completed in 2ms
+349 timing metavuln:load:security-advisory:serve-static:8NP35PpfDEVbqnzPdc9zuVQOxwpjeCWA/vn7Q9SplgLVmZPjGaDssuEM0QllxNS2U4IM79h+Qp8GEO0schn/xw== Completed in 0ms
+350 timing metavuln:calculate:security-advisory:serve-static:8NP35PpfDEVbqnzPdc9zuVQOxwpjeCWA/vn7Q9SplgLVmZPjGaDssuEM0QllxNS2U4IM79h+Qp8GEO0schn/xw== Completed in 3ms
+351 timing metavuln:cache:get:security-advisory:mocha:Dh/8g0VKfoBzYYhBEf5x+uhTOiDjv5SCFocmZlI7fCoM+le7pSMUntlz/wm5kaNxbE7IqeeKETzK3YFl0YBKQA== Completed in 0ms
+352 timing metavuln:load:security-advisory:mocha:3lRnq6xMnbnAKCSL1U7jB7mIOJFF9OWZle8XDwBSXb1J4Zr2VJ1R++zbT/I6rQ1pzI7rgb4ppauuGPbiJTA0Cw== Completed in 1ms
+353 timing metavuln:calculate:security-advisory:mocha:3lRnq6xMnbnAKCSL1U7jB7mIOJFF9OWZle8XDwBSXb1J4Zr2VJ1R++zbT/I6rQ1pzI7rgb4ppauuGPbiJTA0Cw== Completed in 1ms
+354 timing metavuln:cache:get:security-advisory:connect:hEmqIS+2m4YV0ti3lArBHKpBCBmnnATFLtvOM5yWWURrUJKmWYkl2LPZlvxtsdPhnfcNglmWyZ6DJV07a6micg== Completed in 0ms
+355 timing metavuln:load:security-advisory:connect:sRw9hhXzn3ATKqH8HB/V6WI9YkHSnyMgKJY+Qttux3edVRl6nMieKjiw7MXJC3oyDeTvgfzd+o72eaNv6bJJ9w== Completed in 1ms
+356 timing metavuln:calculate:security-advisory:connect:sRw9hhXzn3ATKqH8HB/V6WI9YkHSnyMgKJY+Qttux3edVRl6nMieKjiw7MXJC3oyDeTvgfzd+o72eaNv6bJJ9w== Completed in 1ms
+357 timing metavuln:cache:get:security-advisory:connect:eK3/4hKeDm4wmhzdus7tQ/nZ3IoVdEpj4GpneOBc3URgVUmiOUuaUrN11hjrX7kSaxzyLV01o00HcZCHJwmSuQ== Completed in 0ms
+358 timing metavuln:load:security-advisory:connect:VyBBWzRCPk4QPwU71mkZJ+QZdwW0bnbx/lUJDdvhij3t67jGrB4z2A5Ryyta1VjZgpmZ9kuyannc46B7jSSuiQ== Completed in 1ms
+359 timing metavuln:calculate:security-advisory:connect:VyBBWzRCPk4QPwU71mkZJ+QZdwW0bnbx/lUJDdvhij3t67jGrB4z2A5Ryyta1VjZgpmZ9kuyannc46B7jSSuiQ== Completed in 1ms
+360 timing metavuln:cache:get:security-advisory:csurf:YswceHdjjG9AOF+dLiiReAynNUlKxWkBCTvjf31+0E3aLSKC+1n8n6qiPB1S+avI610Dt27k3q4yPgdF+0aDLg== Completed in 2ms
+361 http fetch GET 200 https://registry.npmjs.org/csurf 3ms (cache hit)
+362 timing metavuln:packument:csurf Completed in 4ms
+363 timing metavuln:load:security-advisory:csurf:+CHKRW/zAKFAgHq5rsienkZbNpetSfCSXiIDfU1GI/9qhpQn41T7aQ8scU/aSfqynV7syfRuPzxWScw0d/tgXw== Completed in 0ms
+364 timing metavuln:calculate:security-advisory:csurf:+CHKRW/zAKFAgHq5rsienkZbNpetSfCSXiIDfU1GI/9qhpQn41T7aQ8scU/aSfqynV7syfRuPzxWScw0d/tgXw== Completed in 4ms
+365 timing metavuln:cache:get:security-advisory:express-session:75XqisjTW457qnzqWKUTAfrkC4RBbuuxshoKgqPUSzVzGdMsiTPEtpPaRzLFWBj6OM/dbvSFl66uw3LFCCcuQA== Completed in 1ms
+366 timing metavuln:load:security-advisory:express-session:57TnUPpEnwvfmMGlR8roTMzIC6MG9ns8V0UxdjEb/Tum5VTpGs6yaD33rlC9fb8DE5wrXpKdjoWW003AiKN92w== Completed in 0ms
+367 timing metavuln:calculate:security-advisory:express-session:57TnUPpEnwvfmMGlR8roTMzIC6MG9ns8V0UxdjEb/Tum5VTpGs6yaD33rlC9fb8DE5wrXpKdjoWW003AiKN92w== Completed in 1ms
+368 timing metavuln:cache:get:security-advisory:csrf-tokens:jb1h9/W31jRGO+HlcsnRrDen98hG694oM3XhxZhv6KOySVBfYZafF1sertWA0g5ZM+kQnuwtetDaniyqJ6EKZw== Completed in 1ms
+369 timing metavuln:load:security-advisory:csrf-tokens:57TnUPpEnwvfmMGlR8roTMzIC6MG9ns8V0UxdjEb/Tum5VTpGs6yaD33rlC9fb8DE5wrXpKdjoWW003AiKN92w== Completed in 0ms
+370 timing metavuln:calculate:security-advisory:csrf-tokens:57TnUPpEnwvfmMGlR8roTMzIC6MG9ns8V0UxdjEb/Tum5VTpGs6yaD33rlC9fb8DE5wrXpKdjoWW003AiKN92w== Completed in 1ms
+371 timing metavuln:cache:get:security-advisory:express:nCyaAzpbF3Ei9507UQrmK++eXMioMdnlc7+q3fxjfZSxwyq3sjiZ2YP1pskmTfyrbb8WmJdqtBEwRTe/BYep0w== Completed in 1ms
+372 timing metavuln:load:security-advisory:express:7riNQP9ffwFgyWBJbK9XhpV/tUmeazXqTis0cbuNReyZmq+KeIaq4+w9X5jNacs0aXewO6XtZwPuitmYtrw/dg== Completed in 2ms
+373 timing metavuln:calculate:security-advisory:express:7riNQP9ffwFgyWBJbK9XhpV/tUmeazXqTis0cbuNReyZmq+KeIaq4+w9X5jNacs0aXewO6XtZwPuitmYtrw/dg== Completed in 3ms
+374 timing metavuln:cache:get:security-advisory:connect:T/sWtk+InNVJ5xXCRVdzEseWsXE6qbmIHK5py0YHav4SZsX9HcYe8nzyUGgV9Ec+PaY1PQr5XYFSq1LEQdPWlw== Completed in 0ms
+375 timing metavuln:load:security-advisory:connect:oFk1+Mw86q/UBLwaW3D+ql799Oidtjg31BiDcn0VXiGUddH1+kMkXheP06kUqqjzF2qweMN/gFy9Rc1Aq0vSRw== Completed in 1ms
+376 timing metavuln:calculate:security-advisory:connect:oFk1+Mw86q/UBLwaW3D+ql799Oidtjg31BiDcn0VXiGUddH1+kMkXheP06kUqqjzF2qweMN/gFy9Rc1Aq0vSRw== Completed in 1ms
+377 timing metavuln:cache:get:security-advisory:connect:5P0dGdaGvM0lyK6LZw64RDAgoIL+UGItLJ6gOvnNhFYqdG8jvWdGT7VdhyiOkAdFRFR74GJWynBaLrQzI3GaBA== Completed in 0ms
+378 timing metavuln:load:security-advisory:connect:1BzRe+hiIs7UpSDI+AUVGWiNl77SLqav1FZ8vFVmIA9bqyn5TAgOWtLFJs1XKrDZw9dvIOaP4q2wjmH6bP3Prw== Completed in 1ms
+379 timing metavuln:calculate:security-advisory:connect:1BzRe+hiIs7UpSDI+AUVGWiNl77SLqav1FZ8vFVmIA9bqyn5TAgOWtLFJs1XKrDZw9dvIOaP4q2wjmH6bP3Prw== Completed in 1ms
+380 timing metavuln:cache:get:security-advisory:connect:GlcXvo7sYcds0renA6mDIr7Bnq+4bl/qeZmr4WwWcqITQ0wivylX8kq0PQLIEH9C8W20eO4FHj8LZnXuJ2OgBA== Completed in 0ms
+381 timing metavuln:load:security-advisory:connect:xYqQdeQU8nBc0T0LD0MHnc3cWAqdThsce8GQW0i4xcK/p6mPBURHNBy9FAr2OZicDqnn9nOSSy8WSQ8kOQFilQ== Completed in 1ms
+382 timing metavuln:calculate:security-advisory:connect:xYqQdeQU8nBc0T0LD0MHnc3cWAqdThsce8GQW0i4xcK/p6mPBURHNBy9FAr2OZicDqnn9nOSSy8WSQ8kOQFilQ== Completed in 1ms
+383 timing metavuln:cache:get:security-advisory:connect:y1CC/Z5YQ0SPtmDK1ca8ibTBzjkZwnAbo1zim4ZLSGtUg/e1MAJXyMCXAY2MaSeyUnORhupQWYzyBn159O1mRQ== Completed in 1ms
+384 timing metavuln:load:security-advisory:connect:fRvPJhGWqCrRN8HNDqtobQUxCLnrVwnu3lH9RVVhv9kMzFW0MlCSWlkUkTdpa7+Qbwlu+2/hbpFbUa0XwKYqpg== Completed in 0ms
+385 timing metavuln:calculate:security-advisory:connect:fRvPJhGWqCrRN8HNDqtobQUxCLnrVwnu3lH9RVVhv9kMzFW0MlCSWlkUkTdpa7+Qbwlu+2/hbpFbUa0XwKYqpg== Completed in 1ms
+386 timing metavuln:cache:get:security-advisory:connect:Ez9nxK0GHJgcaSmbGmo7u5NI+Z/JOt7L8ZLW83r9jBo4i4qFyHIYjarJc1b0oUZI93BYHIn+pVMvVbpp2ZtUlA== Completed in 0ms
+387 timing metavuln:load:security-advisory:connect:rQ/MSZ4kC4FPkzQVJBV7uNXA8JAcCTBDBpcAq7fOvH9ORjtojyJxYzfAjMTatUpwG4mTV9kSv3bQq3NlgayYmQ== Completed in 1ms
+388 timing metavuln:calculate:security-advisory:connect:rQ/MSZ4kC4FPkzQVJBV7uNXA8JAcCTBDBpcAq7fOvH9ORjtojyJxYzfAjMTatUpwG4mTV9kSv3bQq3NlgayYmQ== Completed in 2ms
+389 timing metavuln:cache:get:security-advisory:connect:FYRo/Zn6S8EsEkcPG3qzyc+ArPuibM6l6CgEtTFoxTrlFKgbHGmMtePK54YHv17GlkmBCUFsmLQ+wQD+W227gg== Completed in 0ms
+390 timing metavuln:load:security-advisory:connect:wMGY3CTwe1TilEBppkXmFEhwLd0qajxRq2E+aSYE5xmodo241jSbmUsYne+laUgMsb4eY82rGeNCJeLwFX3edQ== Completed in 1ms
+391 timing metavuln:calculate:security-advisory:connect:wMGY3CTwe1TilEBppkXmFEhwLd0qajxRq2E+aSYE5xmodo241jSbmUsYne+laUgMsb4eY82rGeNCJeLwFX3edQ== Completed in 1ms
+392 timing metavuln:cache:get:security-advisory:connect:EpxSvOWCS3N02PIBJ59nI/rpyj8r7MYUWB/y0/2asf01j0mWW730X1kaRffMehAIl7VNBpEMa5wt1uATm7mYGA== Completed in 0ms
+393 timing metavuln:load:security-advisory:connect:qw01O0NaRpZtiPh4q16xJbFxM/ndr87cAYPfqbo16GlXejpkoTaQQAcNeBlqURdMnkcN1Hzx8epaKALXaFvavg== Completed in 0ms
+394 timing metavuln:calculate:security-advisory:connect:qw01O0NaRpZtiPh4q16xJbFxM/ndr87cAYPfqbo16GlXejpkoTaQQAcNeBlqURdMnkcN1Hzx8epaKALXaFvavg== Completed in 1ms
+395 timing metavuln:cache:get:security-advisory:express:mtsDScdCFmKfTzDH9CmTRG1SA0JluAzPf15n8QSoUA493gejXNkL6VZryLjS977H92WD4ni5MklYFhRRER08PA== Completed in 1ms
+396 timing metavuln:load:security-advisory:express:8D65IKszMyM3EEdZ4p4aTVGoyY96MZh/JoJyPAs+VTuW6OMYNmhRZ8rWWlisMoj+vosQXayIm02FiyBEYiWXQQ== Completed in 1ms
+397 timing metavuln:calculate:security-advisory:express:8D65IKszMyM3EEdZ4p4aTVGoyY96MZh/JoJyPAs+VTuW6OMYNmhRZ8rWWlisMoj+vosQXayIm02FiyBEYiWXQQ== Completed in 2ms
+398 timing metavuln:cache:get:security-advisory:compression:X0Y4HdFPAkKqxzhscnWVZtZfdHCGlfpsK9KQKNqsr136J6+N/cRbZoXlF3YKXSHStAORjdrSlJadoTgK7fJEpg== Completed in 2ms
+399 timing metavuln:load:security-advisory:compression:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 0ms
+400 timing metavuln:calculate:security-advisory:compression:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 2ms
+401 timing metavuln:cache:get:security-advisory:errorhandler:lApKultEsLjvqU3aQHO4kBIqfljQ6/Kp+zHRbnKd51kJvYBxacZSQFW5YOkI5hNCJ4x8SjWkdvH9GkW4UdSWWw== Completed in 2ms
+402 timing metavuln:cache:get:security-advisory:serve-index:0C83d8MNZuRMovDSyHIja7HHIF/VvHtc7SuFw+mdjxgpNMDgsZKncj6d84MfGAgEuAbBzWq5ZGeb8ZjdIBbVpQ== Completed in 1ms
+403 timing metavuln:load:security-advisory:serve-index:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 0ms
+404 timing metavuln:calculate:security-advisory:serve-index:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 1ms
+405 http fetch GET 200 https://registry.npmjs.org/errorhandler 4ms (cache hit)
+406 timing metavuln:packument:errorhandler Completed in 4ms
+407 timing metavuln:load:security-advisory:errorhandler:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 0ms
+408 timing metavuln:calculate:security-advisory:errorhandler:9X/7aFfOPmnElzyfCIAO6Ea+6rwHhOThkcA4Q+VORfmwT+L5SzlMKImIv+5sRUhg0hYRfJ8iLrsnoe7Gb3tJLw== Completed in 4ms
+409 timing metavuln:cache:get:security-advisory:connect:y+tYEzRwaVPckwabmNilyFiOZkGtifzKX/nMj7e8rOfPsPpu2nNaxVxTG18eF/7ivY+WyYmFDBHe2bdeJ64UPQ== Completed in 1ms
+410 timing metavuln:load:security-advisory:connect:YswceHdjjG9AOF+dLiiReAynNUlKxWkBCTvjf31+0E3aLSKC+1n8n6qiPB1S+avI610Dt27k3q4yPgdF+0aDLg== Completed in 1ms
+411 timing metavuln:calculate:security-advisory:connect:YswceHdjjG9AOF+dLiiReAynNUlKxWkBCTvjf31+0E3aLSKC+1n8n6qiPB1S+avI610Dt27k3q4yPgdF+0aDLg== Completed in 2ms
+412 timing metavuln:cache:get:security-advisory:connect:O86Y4whEcafOOHdrxszH59otwmCwT5GQuAli7R/vCpkNL9PnICfA7tCIiBF/BB0lKMZYwf7CxWRqv7vaqonlEw== Completed in 0ms
+413 timing metavuln:load:security-advisory:connect:lApKultEsLjvqU3aQHO4kBIqfljQ6/Kp+zHRbnKd51kJvYBxacZSQFW5YOkI5hNCJ4x8SjWkdvH9GkW4UdSWWw== Completed in 1ms
+414 timing metavuln:calculate:security-advisory:connect:lApKultEsLjvqU3aQHO4kBIqfljQ6/Kp+zHRbnKd51kJvYBxacZSQFW5YOkI5hNCJ4x8SjWkdvH9GkW4UdSWWw== Completed in 1ms
+415 timing auditReport:init Completed in 332ms
+416 timing reify:audit Completed in 834ms
+417 timing reify Completed in 1153ms
+418 silly ADD
+419 timing command:install Completed in 1218ms
+420 verbose exit 0
+421 timing npm Completed in 1274ms
+422 info ok
