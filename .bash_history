@@ -234,3 +234,9 @@ cd ..
 ls
 cd ..
 vi index.js
+git add .
+git commit -m "cm3"
+git push origin master
+git add .
+git commit -m "cm3"
+git push origin master

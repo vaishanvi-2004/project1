@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :x
-|2,0,1765180580,,"x"
+|2,0,1765180898,,"x"
 :wq!
 |2,0,1765177034,,"wq!"
 :wq
@@ -29,34 +29,40 @@
 # Registers:
 
 # File marks:
-'0  5  47  ~/index.js
-|4,48,5,47,1765180580,"~/index.js"
-'1  1  0  /home/index.js
-|4,49,1,0,1765180256,"/home/index.js"
-'2  5  49  ~/nodeapp/test/index.js
-|4,50,5,49,1765178639,"~/nodeapp/test/index.js"
-'3  1  1  ~/nodeapp/test/test.js
-|4,51,1,1,1765177932,"~/nodeapp/test/test.js"
-'4  1  0  ~/htmlproject/index.html
-|4,52,1,0,1765177034,"~/htmlproject/index.html"
-'5  8  18  ~/htmlproject/index.html
-|4,53,8,18,1765176992,"~/htmlproject/index.html"
-'6  12  6  ~/htmlproject/index.html
-|4,54,12,6,1765174102,"~/htmlproject/index.html"
-'7  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,55,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
-'8  1  272  ~/htmlproject/index.html
-|4,56,1,272,1765000435,"~/htmlproject/index.html"
-'9  8  168  ~/htmlproject/index.html
-|4,57,8,168,1765000435,"~/htmlproject/index.html"
+'0  5  41  ~/index.js
+|4,48,5,41,1765180898,"~/index.js"
+'1  5  47  ~/index.js
+|4,49,5,47,1765180580,"~/index.js"
+'2  1  0  /home/index.js
+|4,50,1,0,1765180256,"/home/index.js"
+'3  5  49  ~/nodeapp/test/index.js
+|4,51,5,49,1765178639,"~/nodeapp/test/index.js"
+'4  1  1  ~/nodeapp/test/test.js
+|4,52,1,1,1765177932,"~/nodeapp/test/test.js"
+'5  1  0  ~/htmlproject/index.html
+|4,53,1,0,1765177034,"~/htmlproject/index.html"
+'6  8  18  ~/htmlproject/index.html
+|4,54,8,18,1765176992,"~/htmlproject/index.html"
+'7  12  6  ~/htmlproject/index.html
+|4,55,12,6,1765174102,"~/htmlproject/index.html"
+'8  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
+|4,56,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
+'9  1  272  ~/htmlproject/index.html
+|4,57,1,272,1765000435,"~/htmlproject/index.html"
 
 # Jumplist (newest first):
+-'  5  41  ~/index.js
+|4,39,5,41,1765180898,"~/index.js"
 -'  5  47  ~/index.js
 |4,39,5,47,1765180580,"~/index.js"
 -'  1  0  /home/index.js
 |4,39,1,0,1765180256,"/home/index.js"
 -'  1  0  /home/index.js
 |4,39,1,0,1765180256,"/home/index.js"
+-'  1  0  /home/index.js
+|4,39,1,0,1765180256,"/home/index.js"
+-'  1  0  /home/index.js
+|4,39,1,0,1765180256,"/home/index.js"
 -'  5  49  ~/nodeapp/test/index.js
 |4,39,5,49,1765178639,"~/nodeapp/test/index.js"
 -'  5  49  ~/nodeapp/test/index.js
@@ -65,6 +71,22 @@
 |4,39,5,49,1765178639,"~/nodeapp/test/index.js"
 -'  5  49  ~/nodeapp/test/index.js
 |4,39,5,49,1765178639,"~/nodeapp/test/index.js"
+-'  5  49  ~/nodeapp/test/index.js
+|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
+-'  5  49  ~/nodeapp/test/index.js
+|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
+-'  5  49  ~/nodeapp/test/index.js
+|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
+-'  5  49  ~/nodeapp/test/index.js
+|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
+-'  1  0  ~/nodeapp/test/index.js
+|4,39,1,0,1765178558,"~/nodeapp/test/index.js"
+-'  1  0  ~/nodeapp/test/index.js
+|4,39,1,0,1765178558,"~/nodeapp/test/index.js"
+-'  1  0  ~/nodeapp/test/index.js
+|4,39,1,0,1765178558,"~/nodeapp/test/index.js"
+-'  1  0  ~/nodeapp/test/index.js
+|4,39,1,0,1765178558,"~/nodeapp/test/index.js"
 -'  1  0  ~/nodeapp/test/index.js
 |4,39,1,0,1765178558,"~/nodeapp/test/index.js"
 -'  1  0  ~/nodeapp/test/index.js
@@ -89,6 +111,38 @@
 |4,39,1,1,1765177932,"~/nodeapp/test/test.js"
 -'  1  1  ~/nodeapp/test/test.js
 |4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  1  1  ~/nodeapp/test/test.js
+|4,39,1,1,1765177932,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
+-'  14  16  ~/nodeapp/test/test.js
+|4,39,14,16,1765177887,"~/nodeapp/test/test.js"
 -'  14  16  ~/nodeapp/test/test.js
 |4,39,14,16,1765177887,"~/nodeapp/test/test.js"
 -'  14  16  ~/nodeapp/test/test.js
@@ -137,6 +191,38 @@
 |4,39,1,0,1765177034,"~/htmlproject/index.html"
 -'  1  0  ~/htmlproject/index.html
 |4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
+-'  1  0  ~/htmlproject/index.html
+|4,39,1,0,1765177034,"~/htmlproject/index.html"
 -'  8  18  ~/htmlproject/index.html
 |4,39,8,18,1765176992,"~/htmlproject/index.html"
 -'  8  18  ~/htmlproject/index.html
@@ -165,102 +251,16 @@
 |4,39,8,18,1765176992,"~/htmlproject/index.html"
 -'  8  18  ~/htmlproject/index.html
 |4,39,8,18,1765176992,"~/htmlproject/index.html"
--'  8  18  ~/htmlproject/index.html
-|4,39,8,18,1765176992,"~/htmlproject/index.html"
--'  8  18  ~/htmlproject/index.html
-|4,39,8,18,1765176992,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  12  6  ~/htmlproject/index.html
-|4,39,12,6,1765174102,"~/htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
--'  1  0  /var/lib/jenkins/workspace/Htmlproject/index.html
-|4,39,1,0,1765174024,"/var/lib/jenkins/workspace/Htmlproject/index.html"
 
 # History of marks within files (newest to oldest):
 
 > ~/index.js
-	*	1765180578	0
-	"	5	47
-	^	5	48
-	.	5	47
+	*	1765180896	0
+	"	5	41
+	^	5	42
+	.	5	41
 	+	9	36
-	+	5	47
+	+	5	41
 
 > /home/index.js
 	*	1765180221	0
