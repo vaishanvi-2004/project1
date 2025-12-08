@@ -240,3 +240,33 @@ git push origin master
 git add .
 git commit -m "cm3"
 git push origin master
+cd nodeapp
+cd ..
+vi index.js
+git add .
+git commit -m "cm4"
+git push origin master
+git push origin main
+git remote add  https://github.com/vaishanvi-2004/jenkine-node.js.git
+git remote add origin  https://github.com/vaishanvi-2004/jenkine-nt
+git push origin master
+git remote add  https://github.com/vaishanvi-2004/jenkine-node.js.git
+git push origin master
+git remote add  origin https://github.com/vaishanvi-2004/jenkine-node.js.git
+git push origin master
+cd nodeapp
+ls
+vi index.js
+git add .
+git commit -m "cm4"
+git push origin master
+ls -l
+vi index.js
+git add .
+git commit -m "cm5"
+git push origin master
+cd nodeapp
+sudo mkdir -p /home/ubuntu/node1
+sudo chown jenkins:jenkins /home/ubuntu/node1
+/var/lib/jenkins/workspace/Deploy
+vi package.json
