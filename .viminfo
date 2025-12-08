@@ -12,7 +12,7 @@
 ~h
 # Command Line History (newest to oldest):
 :x
-|2,0,1765189741,,"x"
+|2,0,1765189969,,"x"
 :wq!
 |2,0,1765177034,,"wq!"
 :wq
@@ -32,34 +32,44 @@
 |3,1,36,0,1,0,1765188652," "
 
 # File marks:
-'0  5  36  ~/index.js
-|4,48,5,36,1765189741,"~/index.js"
-'1  1  16  ~/nodeapp/package.json
-|4,49,1,16,1765188657,"~/nodeapp/package.json"
-'2  5  53  ~/nodeapp/index.js
-|4,50,5,53,1765187587,"~/nodeapp/index.js"
-'3  5  34  ~/nodeapp/index.js
-|4,51,5,34,1765187268,"~/nodeapp/index.js"
-'4  5  41  ~/index.js
-|4,52,5,41,1765180898,"~/index.js"
-'5  5  47  ~/index.js
-|4,53,5,47,1765180580,"~/index.js"
-'6  5  47  ~/index.js
-|4,54,5,47,1765180580,"~/index.js"
-'7  1  0  /home/index.js
-|4,55,1,0,1765180256,"/home/index.js"
-'8  5  49  ~/nodeapp/test/index.js
-|4,56,5,49,1765178639,"~/nodeapp/test/index.js"
-'9  1  1  ~/nodeapp/test/test.js
-|4,57,1,1,1765177932,"~/nodeapp/test/test.js"
+'0  5  40  ~/index.js
+|4,48,5,40,1765189969,"~/index.js"
+'1  5  36  ~/index.js
+|4,49,5,36,1765189741,"~/index.js"
+'2  1  16  ~/nodeapp/package.json
+|4,50,1,16,1765188657,"~/nodeapp/package.json"
+'3  5  53  ~/nodeapp/index.js
+|4,51,5,53,1765187587,"~/nodeapp/index.js"
+'4  5  34  ~/nodeapp/index.js
+|4,52,5,34,1765187268,"~/nodeapp/index.js"
+'5  5  41  ~/index.js
+|4,53,5,41,1765180898,"~/index.js"
+'6  5  41  ~/index.js
+|4,54,5,41,1765180898,"~/index.js"
+'7  5  47  ~/index.js
+|4,55,5,47,1765180580,"~/index.js"
+'8  5  47  ~/index.js
+|4,56,5,47,1765180580,"~/index.js"
+'9  5  47  ~/index.js
+|4,57,5,47,1765180580,"~/index.js"
 
 # Jumplist (newest first):
+-'  5  40  ~/index.js
+|4,39,5,40,1765189969,"~/index.js"
 -'  5  36  ~/index.js
 |4,39,5,36,1765189741,"~/index.js"
 -'  1  16  ~/nodeapp/package.json
 |4,39,1,16,1765188657,"~/nodeapp/package.json"
 -'  1  16  ~/nodeapp/package.json
 |4,39,1,16,1765188657,"~/nodeapp/package.json"
+-'  1  16  ~/nodeapp/package.json
+|4,39,1,16,1765188657,"~/nodeapp/package.json"
+-'  1  16  ~/nodeapp/package.json
+|4,39,1,16,1765188657,"~/nodeapp/package.json"
+-'  13  20  ~/nodeapp/package.json
+|4,39,13,20,1765188622,"~/nodeapp/package.json"
+-'  13  20  ~/nodeapp/package.json
+|4,39,13,20,1765188622,"~/nodeapp/package.json"
 -'  13  20  ~/nodeapp/package.json
 |4,39,13,20,1765188622,"~/nodeapp/package.json"
 -'  13  20  ~/nodeapp/package.json
@@ -72,6 +82,22 @@
 |4,39,5,53,1765187587,"~/nodeapp/index.js"
 -'  5  53  ~/nodeapp/index.js
 |4,39,5,53,1765187587,"~/nodeapp/index.js"
+-'  5  53  ~/nodeapp/index.js
+|4,39,5,53,1765187587,"~/nodeapp/index.js"
+-'  5  53  ~/nodeapp/index.js
+|4,39,5,53,1765187587,"~/nodeapp/index.js"
+-'  5  53  ~/nodeapp/index.js
+|4,39,5,53,1765187587,"~/nodeapp/index.js"
+-'  5  53  ~/nodeapp/index.js
+|4,39,5,53,1765187587,"~/nodeapp/index.js"
+-'  5  34  ~/nodeapp/index.js
+|4,39,5,34,1765187268,"~/nodeapp/index.js"
+-'  5  34  ~/nodeapp/index.js
+|4,39,5,34,1765187268,"~/nodeapp/index.js"
+-'  5  34  ~/nodeapp/index.js
+|4,39,5,34,1765187268,"~/nodeapp/index.js"
+-'  5  34  ~/nodeapp/index.js
+|4,39,5,34,1765187268,"~/nodeapp/index.js"
 -'  5  34  ~/nodeapp/index.js
 |4,39,5,34,1765187268,"~/nodeapp/index.js"
 -'  5  34  ~/nodeapp/index.js
@@ -228,42 +254,16 @@
 |4,39,1,0,1765180256,"/home/index.js"
 -'  1  0  /home/index.js
 |4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  1  0  /home/index.js
-|4,39,1,0,1765180256,"/home/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
--'  5  49  ~/nodeapp/test/index.js
-|4,39,5,49,1765178639,"~/nodeapp/test/index.js"
 
 # History of marks within files (newest to oldest):
 
 > ~/index.js
-	*	1765189739	0
-	"	5	36
-	^	5	37
-	.	5	36
+	*	1765189967	0
+	"	5	40
+	^	5	41
+	.	5	40
 	+	9	36
-	+	5	36
+	+	5	40
 
 > ~/nodeapp/package.json
 	*	1765188654	0
