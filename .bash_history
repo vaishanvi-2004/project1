@@ -270,3 +270,54 @@ sudo mkdir -p /home/ubuntu/node1
 sudo chown jenkins:jenkins /home/ubuntu/node1
 /var/lib/jenkins/workspace/Deploy
 vi package.json
+cd nodepp
+mkdir nodeapp
+mkdir nodeapp1
+sudo apt update
+ls
+cd nodeapp
+cd ..
+vi index.js
+git add .
+git commit -m "cm4"
+git push origin master
+git remote add origin https://github.com/vaishanvi-2004/jenkine-node.js.git
+git add .
+git commit -m "cm5"
+git commit -m "cm4"
+vi index.js
+git add .
+git commit -m "cm4"
+git push origin master
+git remote -v
+git remote set-url origin https://github.com/vaishnavi-2004/jenkine-nt.git
+git push origin master
+git remote set-url origin https://github.com/vaishanvi-2004/jenkine-node.js.git 
+git push origin master
+git push --help
+git remote set-url origin https://github.com/vaishnavi-2004/jenkine-node.js.git
+git remote -v
+[200~git pull origin master --allow-unrelated-histories
+~git pull origin master --allow-unrelated-histories
+sudo git pull origin master --allow-unrelated-histories
+ls
+sudo apt update
+sudo npm install -g pm2
+ls
+cd nodeapp
+ls
+ls -a
+cd nodeapp
+vi index.js
+git add .
+git commit -m "cm1"
+git remote add origin https://github.com/vaishanvi-2004
+git push origin master
+git ls-remote https://github.com/vaishanvi-2004/pipelinerepo
+sudo apt update
+sudo su
+ls
+cd nodeapp
+ls
+ls-a
+ls -a
