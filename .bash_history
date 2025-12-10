@@ -321,3 +321,31 @@ cd nodeapp
 ls
 ls-a
 ls -a
+vi index.js
+git add .
+git commit -m "cm1"
+git remote add origin https://github.com/vaishanvi-2004
+git remote add origin2  https://github.com/vaishanvi-2004
+git push origin master
+cd nodeapp
+git add .
+git commit -m "cm1"
+cd nodeapp
+vi  index.js
+git add .
+git commit -m "cm"
+git remote add origin3 https://github.com/vaishanvi-2004/pipeline1.git
+git push origin master
+ls 
+cd htmlproject
+ls
+vi index.js
+vi index.html
+git add .
+git commit -m "cm1"
+git remote add origin1 https://github.com/vaishanvi-2004/html-project.git
+git remote add origin3  https://github.com/vaishanvi-2004/html-project.git
+git push origin3 master
+git push origin3 main
+ls
+cat index.html
